@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complex SW СУСТАВЫ — комплекс из 9 активных компонентов для ежедневной нутритивной поддержки суставов. Питаем. Восстанавливаем. Сохраняем подвижность.">
+  <meta name="theme-color" content="#1B6FBB">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Свобода движения — Complex SW СУСТАВЫ">
+  <meta property="og:description" content="Комплекс для тех, кто хочет свободно двигаться и заботиться о своих суставах каждый день.">
+  <meta property="og:image"       content="assets/img/og-image.jpg">
+  <meta property="og:url"         content="https://fmf.ru/">
+
+  <!-- Favicon -->
+  <link rel="icon"             href="assets/img/favicon.ico"           type="image/x-icon">
+  <link rel="icon"             href="assets/img/favicon.svg"           type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Preload критичных ресурсов -->
+  <link rel="preload" href="assets/fonts/Onest-SemiBold.ttf" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Onest-Regular.ttf"  as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/product/jar-hero.webp"   as="image">
+
+  <!-- Стили -->
+  <link rel="stylesheet" href="dist/css/main.css">
+
+  <title>Свобода движения — Complex SW СУСТАВЫ | FMF</title>
+</head>
+
+<body class="page__body">
+
+  <!-- ============================================================
+       SKIP-LINK — доступность (screen reader / keyboard nav)
+       Первый интерактивный элемент на странице.
+       Становится видимым при фокусе клавиатурой.
+  ============================================================ -->
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+
+  <!-- ============================================================
+       HEADER — «шапка» сайта
+       ─────────────────────────────────────────────────────────
+       Семантика: <header> + <nav> с aria-label.
+       Sticky: класс header--scrolled добавляется JS-модулем
+               sticky-header.js через IntersectionObserver.
+       Мобильное меню: .nav получает класс is-open через burger.js.
+       Оверлей .overlay закрывает меню по клику вне drawer.
+  ============================================================ -->
+  <header class="header" id="header" role="banner">
+    <div class="header__container container">
+
+      <!-- Логотип -->
+      <a class="header__logo logo" href="/" aria-label="FMF — на главную">
+        <img
+          class="logo__img"
+          src="assets/img/logo.svg"
+          alt="FMF Supplements"
+          width="80"
+          height="32"
+        >
+      </a>
+
+      <!-- Навигация — скрыта на мобильном, drawer при открытии бургера -->
+      <nav
+        class="header__nav nav"
+        id="nav"
+        aria-label="Основная навигация"
+      >
+        <ul class="nav__list" role="list">
+          <li class="nav__item">
+            <a class="nav__link" href="#about">О продукте</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#ingredients">Состав</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#audience">Для кого</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#comparison">Сравнение</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#purchase">Купить</a>
+          </li>
+        </ul>
+
+        <!-- CTA внутри drawer (только мобильный) -->
+        <a class="nav__cta btn btn--primary" href="#purchase">
+          Купить сейчас
+        </a>
+      </nav>
+
+      <!-- CTA — видна только на десктопе -->
+      <a
+        class="header__cta btn btn--primary"
+        href="#purchase"
+        aria-label="Купить Complex SW СУСТАВЫ"
+      >
+        Купить сейчас
+      </a>
+
+      <!-- Кнопка бургера — видна только на мобильном -->
+      <button
+        class="header__burger burger"
+        id="burger"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Оверлей для мобильного меню -->
+  <div
+    class="overlay"
+    id="overlay"
+    aria-hidden="true"
+    role="presentation"
+  ></div>
+
+
+  <!-- ============================================================
+       MAIN — основной контент страницы
+  ============================================================ -->
+  <main class="main" id="main-content" tabindex="-1">
+
+
+    <!-- ==========================================================
+         SECTION 1 — HERO
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> с aria-label.
+         Левая колонка: заголовок, подзаголовок, бейджи, CTA.
+         Правая колонка: <picture> с srcset для WebP + PNG fallback.
+         Декоративный волновой SVG-фон — aria-hidden.
+    ========================================================== -->
+    <section
+      class="hero section"
+      id="hero"
+      aria-label="Главный экран — свобода движения"
+    >
+      <!-- Декоративный фон (не несёт смысловой нагрузки) -->
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          class="hero__wave"
+          src="assets/img/bg/hero-wave.svg"
+          alt=""
+          role="presentation"
+          width="1440"
+          height="600"
+          loading="eager"
+          decoding="async"
+        >
+      </div>
+
+      <div class="hero__container container">
+
+        <!-- Текстовый блок -->
+        <div class="hero__content">
+
+          <!-- Бейдж-метка над заголовком -->
+          <p class="hero__badge badge">
+            «Complex SW СУСТАВЫ» — первая в линейке для двигательного аппарата
+          </p>
+
+          <h1 class="hero__title">
+            Свобода<br>движения
+          </h1>
+
+          <p class="hero__subtitle">
+            Для тех, кто хочет свободно двигаться<br>
+            и заботиться о своих суставах каждый день
+          </p>
+
+          <!-- Характеристики продукта -->
+          <ul class="hero__specs specs-list" role="list" aria-label="Характеристики продукта">
+            <li class="specs-list__item">
+              <span class="specs-list__icon" aria-hidden="true">
+                <img src="assets/icons/capsule.svg" alt="" width="20" height="20">
+              </span>
+              <span class="specs-list__text">1 порция = 17 обычных капсул</span>
+            </li>
+            <li class="specs-list__item">
+              <span class="specs-list__icon" aria-hidden="true">
+                <img src="assets/icons/package.svg" alt="" width="20" height="20">
+              </span>
+              <span class="specs-list__text">400 г / 30 порций · Месячный курс</span>
+            </li>
+          </ul>
+
+          <a
+            class="hero__cta btn btn--primary btn--lg"
+            href="#purchase"
+            aria-label="Перейти к покупке Complex SW СУСТАВЫ"
+          >
+            Купить сейчас
+          </a>
+
+        </div>
+
+        <!-- Изображение продукта -->
+        <div class="hero__media" aria-hidden="true">
+          <picture class="hero__picture">
+            <source
+              srcset="
+                assets/img/product/jar-hero@1x.webp 1x,
+                assets/img/product/jar-hero@2x.webp 2x
+              "
+              type="image/webp"
+            >
+            <source
+              srcset="
+                assets/img/product/jar-hero@1x.png 1x,
+                assets/img/product/jar-hero@2x.png 2x
+              "
+              type="image/png"
+            >
+            <img
+              class="hero__image"
+              src="assets/img/product/jar-hero@1x.png"
+              alt="Банка Complex SW СУСТАВЫ 400г"
+              width="520"
+              height="560"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </picture>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 2 — ABOUT / USP
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> с aria-labelledby.
+         Две колонки: иллюстрация сустава (left) + текст (right).
+         Кнопка ведёт якорем на секцию #purchase.
+    ========================================================== -->
+    <section
+      class="about section"
+      id="about"
+      aria-labelledby="about-title"
+    >
+      <div class="about__container container">
+
+        <!-- Иллюстрация -->
+        <div class="about__media">
+          <picture class="about__picture">
+            <source
+              srcset="assets/img/product/joint.webp"
+              type="image/webp"
+            >
+            <img
+              class="about__image"
+              src="assets/img/product/joint.png"
+              alt="Трёхмерная модель коленного сустава"
+              width="480"
+              height="480"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+        </div>
+
+        <!-- Текст -->
+        <div class="about__text">
+          <h2 class="about__title section-title" id="about-title">
+            Комплекс для тех, кто хочет свободно двигаться
+            и заботиться о своих суставах каждый день
+          </h2>
+
+          <p class="about__description">
+            Комплекс для ежедневной нутритивной поддержки суставов
+            и естественного обновления хрящевой ткани, помогающий
+            сохранять подвижность и комфорт при активном образе жизни.
+          </p>
+
+          <a
+            class="about__cta btn btn--outline"
+            href="#purchase"
+            aria-label="Перейти к покупке"
+          >
+            Оставить заявку
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 3 — FEATURES (преимущества)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → <ul> с карточками.
+         5 карточек в зигзаг-раскладке вокруг изображения продукта.
+         На мобильном — линейный список.
+         data-index используется SCSS для позиционирования карточек
+         в grid-area на десктопе.
+    ========================================================== -->
+    <section
+      class="features section"
+      id="features"
+      aria-labelledby="features-title"
+    >
+      <div class="features__container container">
+
+        <!-- Центральное изображение продукта (декор на десктопе) -->
+        <div class="features__product" aria-hidden="true">
+          <picture>
+            <source
+              srcset="assets/img/product/jar-center.webp"
+              type="image/webp"
+            >
+            <img
+              class="features__product-img"
+              src="assets/img/product/jar-center.png"
+              alt=""
+              width="280"
+              height="320"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+        </div>
+
+        <!-- Заголовок (visually hidden на десктопе, виден на мобильном) -->
+        <h2 class="features__title visually-hidden" id="features-title">
+          Преимущества комплекса
+        </h2>
+
+        <!-- Список карточек -->
+        <ul class="features__list" role="list">
+
+          <li class="features__item feature-card" data-index="1">
+            <div class="feature-card__icon" aria-hidden="true">
+              <img
+                src="assets/icons/features/regeneration.svg"
+                alt=""
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="feature-card__title">Регенерация</h3>
+            <p class="feature-card__text">
+              Стимулирует процессы обновления хрящевой ткани
+              и поддерживает её эластичность
+            </p>
+          </li>
+
+          <li class="features__item feature-card" data-index="2">
+            <div class="feature-card__icon" aria-hidden="true">
+              <img
+                src="assets/icons/features/nutrition.svg"
+                alt=""
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="feature-card__title">Питание суставов</h3>
+            <p class="feature-card__text">
+              Обеспечивает доставку нутриентов непосредственно
+              в синовиальную жидкость
+            </p>
+          </li>
+
+          <li class="features__item feature-card" data-index="3">
+            <div class="feature-card__icon" aria-hidden="true">
+              <img
+                src="assets/icons/features/result.svg"
+                alt=""
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="feature-card__title">Результат</h3>
+            <p class="feature-card__text">
+              Снижение дискомфорта при движении уже
+              через 4 недели регулярного применения
+            </p>
+          </li>
+
+          <li class="features__item feature-card" data-index="4">
+            <div class="feature-card__icon" aria-hidden="true">
+              <img
+                src="assets/icons/features/special.svg"
+                alt=""
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="feature-card__title">Особенный состав</h3>
+            <p class="feature-card__text">
+              9 активных компонентов в одной порции вместо
+              разрозненных добавок и таблеток
+            </p>
+          </li>
+
+          <li class="features__item feature-card" data-index="5">
+            <div class="feature-card__icon" aria-hidden="true">
+              <img
+                src="assets/icons/features/complex.svg"
+                alt=""
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="feature-card__title">Комплексный эффект</h3>
+            <p class="feature-card__text">
+              Работает сразу на нескольких уровнях:
+              питание, защита, восстановление
+            </p>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 4 — PRODUCT BANNER
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> с фиговым aria-label.
+         Синий акцентный блок: три банки + слоган + CTA.
+         role="img" у группы банок — для скринридеров.
+    ========================================================== -->
+    <section
+      class="banner section section--blue"
+      id="banner"
+      aria-label="О продукте — питаем, восстанавливаем, сохраняем подвижность"
+    >
+      <div class="banner__container container">
+
+        <!-- Три банки продукта -->
+        <div
+          class="banner__products"
+          role="img"
+          aria-label="Линейка продуктов Complex SW СУСТАВЫ"
+        >
+          <picture class="banner__product-pic banner__product-pic--left">
+            <source srcset="assets/img/product/jar-sm-left.webp"  type="image/webp">
+            <img
+              class="banner__product-img"
+              src="assets/img/product/jar-sm-left.png"
+              alt=""
+              width="160"
+              height="200"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+
+          <picture class="banner__product-pic banner__product-pic--center">
+            <source srcset="assets/img/product/jar-lg-center.webp" type="image/webp">
+            <img
+              class="banner__product-img"
+              src="assets/img/product/jar-lg-center.png"
+              alt=""
+              width="220"
+              height="260"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+
+          <picture class="banner__product-pic banner__product-pic--right">
+            <source srcset="assets/img/product/jar-sm-right.webp"  type="image/webp">
+            <img
+              class="banner__product-img"
+              src="assets/img/product/jar-sm-right.png"
+              alt=""
+              width="160"
+              height="200"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+        </div>
+
+        <!-- Слоган -->
+        <div class="banner__content">
+          <p class="banner__tagline">
+            Питаем. Восстанавливаем. Сохраняем подвижность.
+          </p>
+          <p class="banner__description">
+            БАД «Complex SW СУСТАВЫ» от Optirace решает
+            триединые задачи здоровья суставов
+          </p>
+          <a
+            class="banner__cta btn btn--white"
+            href="#purchase"
+            aria-label="Купить Complex SW СУСТАВЫ"
+          >
+            Купить сейчас
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 5 — INGREDIENTS (состав)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → <dl> (definition list).
+         <dt> — название компонента, <dd> — его описание.
+         Это семантически точнее, чем <ul>/<li> для пар
+         «термин / определение».
+         Фото порошка слева — декоративная роль, aria-hidden.
+    ========================================================== -->
+    <section
+      class="ingredients section"
+      id="ingredients"
+      aria-labelledby="ingredients-title"
+    >
+      <div class="ingredients__container container">
+
+        <!-- Изображение порошка (декор) -->
+        <div class="ingredients__media" aria-hidden="true">
+          <picture>
+            <source
+              srcset="assets/img/product/powder.webp"
+              type="image/webp"
+            >
+            <img
+              class="ingredients__image"
+              src="assets/img/product/powder.png"
+              alt=""
+              width="400"
+              height="440"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+        </div>
+
+        <!-- Список ингредиентов -->
+        <div class="ingredients__content">
+
+          <h2 class="ingredients__title section-title" id="ingredients-title">
+            «Complex SW СУСТАВЫ» — комплекс<br>
+            из <mark class="ingredients__highlight">9 активных компонентов</mark>
+          </h2>
+
+          <dl class="ingredients__list ingredients-list">
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Глюкозамин</dt>
+              <dd class="ingredients-list__desc">
+                Строительный материал для хряща,
+                стимулирует синтез гиалуроновой кислоты
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">МСМ</dt>
+              <dd class="ingredients-list__desc">
+                Органическая сера — источник для синтеза
+                коллагена и кератина
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Коллаген</dt>
+              <dd class="ingredients-list__desc">
+                Неденатурированный коллаген II типа
+                для восстановления хрящевой матрицы
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Витамин B</dt>
+              <dd class="ingredients-list__desc">
+                Поддерживает нервную проводимость
+                и снижает воспалительный ответ
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Сера</dt>
+              <dd class="ingredients-list__desc">
+                Участвует в поддержании структуры
+                соединительной ткани
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Хондроитин</dt>
+              <dd class="ingredients-list__desc">
+                Удерживает воду в хряще, обеспечивает
+                амортизирующие свойства сустава
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Витамин C</dt>
+              <dd class="ingredients-list__desc">
+                Мощный антиоксидант, участвует в синтезе
+                коллагена и укрепляет иммунитет
+              </dd>
+            </div>
+
+            <div class="ingredients-list__item">
+              <dt class="ingredients-list__name">Магний</dt>
+              <dd class="ingredients-list__desc">
+                Регулирует мышечный тонус, снижает
+                спазмы и судороги в ногах
+              </dd>
+            </div>
+
+          </dl>
+
+          <a
+            class="ingredients__cta btn btn--primary"
+            href="#purchase"
+            aria-label="Купить комплекс"
+          >
+            Купить сейчас
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 6 — AUDIENCE (для кого)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → слайдер возрастных групп.
+         role="region" + aria-roledescription="слайдер".
+         Каждый слайд — <article> с role="group" и aria-label.
+         Навигация: <button> с aria-label для каждой кнопки.
+         Dots: список radio-кнопок (доступная альтернатива кружкам).
+    ========================================================== -->
+    <section
+      class="audience section"
+      id="audience"
+      aria-labelledby="audience-title"
+    >
+      <div class="audience__container container">
+
+        <h2 class="audience__title section-title" id="audience-title">
+          Подходит для всех, кто заботится<br>
+          о своём здоровье и думает о своём<br>
+          будущем заранее
+        </h2>
+
+        <!-- Слайдер -->
+        <div
+          class="audience__slider slider"
+          id="audience-slider"
+          role="region"
+          aria-roledescription="слайдер"
+          aria-label="Возрастные группы"
+        >
+
+          <!-- Слайды -->
+          <div class="slider__track" aria-live="polite" aria-atomic="false">
+
+            <article
+              class="slider__slide"
+              role="group"
+              aria-roledescription="слайд"
+              aria-label="Возрастная группа 18+ лет, 1 из 3"
+            >
+              <div class="slider__media" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/audience/age-18.webp" type="image/webp">
+                  <img
+                    class="slider__image"
+                    src="assets/img/audience/age-18.jpg"
+                    alt=""
+                    width="1200"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </picture>
+              </div>
+              <div class="slider__content">
+                <p class="slider__age">18+ лет</p>
+                <p class="slider__text">
+                  Профилактика — лучшее лечение.
+                  Начните поддерживать суставы до появления дискомфорта.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="slider__slide"
+              role="group"
+              aria-roledescription="слайд"
+              aria-label="Возрастная группа 35+ лет, 2 из 3"
+              aria-hidden="true"
+            >
+              <div class="slider__media" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/audience/age-35.webp" type="image/webp">
+                  <img
+                    class="slider__image"
+                    src="assets/img/audience/age-35.jpg"
+                    alt=""
+                    width="1200"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </picture>
+              </div>
+              <div class="slider__content">
+                <p class="slider__age">35+ лет</p>
+                <p class="slider__text">
+                  Активный образ жизни требует усиленной поддержки —
+                  не давайте суставам сдавать позиции.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="slider__slide"
+              role="group"
+              aria-roledescription="слайд"
+              aria-label="Возрастная группа 50+ лет, 3 из 3"
+              aria-hidden="true"
+            >
+              <div class="slider__media" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/audience/age-50.webp" type="image/webp">
+                  <img
+                    class="slider__image"
+                    src="assets/img/audience/age-50.jpg"
+                    alt=""
+                    width="1200"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </picture>
+              </div>
+              <div class="slider__content">
+                <p class="slider__age">50+ лет</p>
+                <p class="slider__text">
+                  Восстановление подвижности и снижение дискомфорта
+                  при хронических изменениях суставов.
+                </p>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Стрелки навигации -->
+          <button
+            class="slider__arrow slider__arrow--prev"
+            type="button"
+            aria-label="Предыдущий слайд"
+            aria-controls="audience-slider"
+          >
+            <img src="assets/icons/arrow-left.svg" alt="" width="24" height="24" aria-hidden="true">
+          </button>
+          <button
+            class="slider__arrow slider__arrow--next"
+            type="button"
+            aria-label="Следующий слайд"
+            aria-controls="audience-slider"
+          >
+            <img src="assets/icons/arrow-right.svg" alt="" width="24" height="24" aria-hidden="true">
+          </button>
+
+          <!-- Dots — доступная реализация через radio-группу -->
+          <div
+            class="slider__dots"
+            role="group"
+            aria-label="Выберите слайд"
+          >
+            <button
+              class="slider__dot slider__dot--active"
+              type="button"
+              aria-label="Слайд 1: 18+ лет"
+              aria-pressed="true"
+              data-slide="0"
+            ></button>
+            <button
+              class="slider__dot"
+              type="button"
+              aria-label="Слайд 2: 35+ лет"
+              aria-pressed="false"
+              data-slide="1"
+            ></button>
+            <button
+              class="slider__dot"
+              type="button"
+              aria-label="Слайд 3: 50+ лет"
+              aria-pressed="false"
+              data-slide="2"
+            ></button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 7 — COMPARISON (сравнение с аналогами)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → <table> с <caption>.
+         <scope="col"> / <scope="row"> для доступности таблицы.
+         На мобильном обёртка .comparison__scroll даёт
+         overflow-x: auto без потери данных.
+    ========================================================== -->
+    <section
+      class="comparison section"
+      id="comparison"
+      aria-labelledby="comparison-title"
+    >
+      <div class="comparison__container container">
+
+        <h2 class="comparison__title section-title" id="comparison-title">
+          Сравнение с другими продуктами
+        </h2>
+
+        <!-- Обёртка для горизонтального скролла на мобильном -->
+        <div class="comparison__scroll" role="region" aria-label="Таблица сравнения, прокрутите по горизонтали на мобильных устройствах" tabindex="0">
+
+          <table class="comparison__table comparison-table" aria-describedby="comparison-title">
+            <caption class="visually-hidden">
+              Сравнение Complex SW СУСТАВЫ с конкурентами по ключевым параметрам
+            </caption>
+
+            <colgroup>
+              <col class="comparison-table__col comparison-table__col--feature">
+              <col class="comparison-table__col comparison-table__col--our">
+              <col class="comparison-table__col comparison-table__col--other">
+              <col class="comparison-table__col comparison-table__col--other">
+            </colgroup>
+
+            <thead class="comparison-table__head">
+              <tr>
+                <th class="comparison-table__th" scope="col">Параметр</th>
+                <th class="comparison-table__th comparison-table__th--highlight" scope="col">
+                  Complex SW СУСТАВЫ
+                  <span class="comparison-table__badge">Наш продукт</span>
+                </th>
+                <th class="comparison-table__th" scope="col">Курс на 1 месяц</th>
+                <th class="comparison-table__th" scope="col">1 порция = 17 обычных капсул</th>
+              </tr>
+            </thead>
+
+            <tbody class="comparison-table__body">
+              <tr class="comparison-table__row">
+                <th class="comparison-table__th" scope="row">Глюкозамин</th>
+                <td class="comparison-table__td comparison-table__td--highlight">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="comparison-table__row">
+                <th class="comparison-table__th" scope="row">Хондроитин</th>
+                <td class="comparison-table__td comparison-table__td--highlight">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="comparison-table__row">
+                <th class="comparison-table__th" scope="row">МСМ</th>
+                <td class="comparison-table__td comparison-table__td--highlight">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="comparison-table__row">
+                <th class="comparison-table__th" scope="row">Коллаген II типа</th>
+                <td class="comparison-table__td comparison-table__td--highlight">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="comparison-table__row">
+                <th class="comparison-table__th" scope="row">Витамин C + B</th>
+                <td class="comparison-table__td comparison-table__td--highlight">
+                  <span class="comparison-table__check" aria-label="Есть">
+                    <img src="assets/icons/check.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+                <td class="comparison-table__td">
+                  <span class="comparison-table__cross" aria-label="Нет">
+                    <img src="assets/icons/cross.svg" alt="" width="20" height="20">
+                  </span>
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+
+        </div>
+
+        <!-- Итоговый акцент рядом с таблицей -->
+        <aside class="comparison__aside" aria-label="Итог сравнения">
+          <picture>
+            <source srcset="assets/img/product/jar-comparison.webp" type="image/webp">
+            <img
+              class="comparison__image"
+              src="assets/img/product/jar-comparison.png"
+              alt="Банка Complex SW СУСТАВЫ"
+              width="280"
+              height="320"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+          <p class="comparison__aside-text">Курс на 1 месяц</p>
+          <a
+            class="comparison__cta btn btn--primary"
+            href="#purchase"
+            aria-label="Купить Complex SW СУСТАВЫ"
+          >
+            Купить сейчас
+          </a>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 8 — PURCHASE CTA (покупка)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> с двумя блоками внутри:
+           1. .purchase__offer — цена, банка, кнопка покупки
+           2. .purchase__instructions — как принимать
+         <strong> для выделения важных чисел (не просто bold).
+         <time> для указания частоты приёма.
+    ========================================================== -->
+    <section
+      class="purchase section section--blue"
+      id="purchase"
+      aria-labelledby="purchase-title"
+    >
+      <div class="purchase__container container">
+
+        <!-- Оффер -->
+        <div class="purchase__offer">
+          <h2 class="purchase__title section-title" id="purchase-title">
+            «Complex SW СУСТАВЫ» для опорно-двигательного аппарата
+          </h2>
+
+          <picture class="purchase__picture" aria-hidden="true">
+            <source srcset="assets/img/product/jar-purchase.webp" type="image/webp">
+            <img
+              class="purchase__image"
+              src="assets/img/product/jar-purchase.png"
+              alt="Complex SW СУСТАВЫ 400г — банка"
+              width="300"
+              height="340"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+
+          <div class="purchase__pricing" aria-label="Цена и условия">
+            <p class="purchase__price">
+              <strong class="purchase__price-value">3 660 ₽</strong>
+              <span class="purchase__price-note">за банку 400 г / 30 порций</span>
+            </p>
+          </div>
+
+          <a
+            class="purchase__cta btn btn--white btn--lg"
+            href="https://shop.fmf.ru/product/complex-sw-sustavy"
+            rel="noopener"
+            aria-label="Купить Complex SW СУСТАВЫ за 3 660 ₽"
+          >
+            Купить сейчас
+          </a>
+        </div>
+
+        <!-- Инструкция по применению -->
+        <aside class="purchase__instructions instructions" aria-label="Инструкция по применению">
+          <h3 class="instructions__title">Инструкция и рекомендации по применению</h3>
+
+          <ol class="instructions__list" role="list">
+            <li class="instructions__item">
+              <span class="instructions__step" aria-hidden="true">1</span>
+              <p class="instructions__text">
+                Принимайте <strong>1 раз в день</strong>
+              </p>
+            </li>
+            <li class="instructions__item">
+              <span class="instructions__step" aria-hidden="true">2</span>
+              <p class="instructions__text">
+                Растворите <strong>1 мерную ложку (13 г)</strong> в <strong>250–350 мл</strong> воды
+              </p>
+            </li>
+            <li class="instructions__item">
+              <span class="instructions__step" aria-hidden="true">3</span>
+              <p class="instructions__text">
+                Принимайте утром
+              </p>
+            </li>
+          </ol>
+
+          <picture class="instructions__image-wrap" aria-hidden="true">
+            <source srcset="assets/img/product/scoop-glass.webp" type="image/webp">
+            <img
+              class="instructions__image"
+              src="assets/img/product/scoop-glass.png"
+              alt=""
+              width="280"
+              height="200"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 9 — FAQ (вопросы и ответы)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → список с <details>/<summary>.
+         <details> — нативный аккордеон без JS (опционально).
+         aria-expanded управляется accordion.js для анимации.
+         Структурированные данные FAQ (JSON-LD) в <head> или ниже.
+    ========================================================== -->
+    <section
+      class="faq section"
+      id="faq"
+      aria-labelledby="faq-title"
+    >
+      <div class="faq__container container">
+
+        <h2 class="faq__title section-title" id="faq-title">
+          Остались вопросы? Напишите нам
+        </h2>
+
+        <ul class="faq__list" role="list">
+
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Можно ли «Complex SW СУСТАВЫ» принимать с другими препаратами?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq__answer">
+                <p>
+                  Продукт является БАДом и совместим с большинством
+                  лекарственных препаратов. При наличии хронических
+                  заболеваний и постоянном приёме лекарств рекомендуем
+                  предварительно проконсультироваться с врачом.
+                </p>
+              </div>
+            </details>
+          </li>
+
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Почему в форме порошка, а не капсул?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq__answer">
+                <p>
+                  Одна порция порошка содержит столько активных
+                  компонентов, сколько потребовалось бы 17 обычных
+                  капсул. Порошковая форма обеспечивает максимальную
+                  биодоступность и удобство дозирования.
+                </p>
+              </div>
+            </details>
+          </li>
+
+          <li class="faq__item">
+            <details class="faq__details">
+              <summary class="faq__question">
+                Какие показания для приёма суставного комплекса?
+                <span class="faq__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq__answer">
+                <p>
+                  Профилактика и поддержка здоровья суставов, хрящей
+                  и связок при активном образе жизни, занятиях спортом,
+                  а также при возрастных изменениях опорно-двигательного
+                  аппарата.
+                </p>
+              </div>
+            </details>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SECTION 10 — CONTACT FORM (форма обратной связи)
+         ──────────────────────────────────────────────────────────
+         Семантика: <section> → <form> с action/method.
+         Каждое поле обязательно имеет <label>.
+         aria-required, aria-describedby для подсказок ошибок.
+         <fieldset> не нужен для плоской формы (нет логических групп).
+    ========================================================== -->
+    <section
+      class="contact section"
+      id="contact"
+      aria-labelledby="contact-title"
+    >
+      <div class="contact__container container">
+
+        <h2 class="contact__title section-title" id="contact-title">
+          Остались вопросы? Напишите нам
+        </h2>
+
+        <form
+          class="contact__form form"
+          id="contact-form"
+          action="/ajax/form.php"
+          method="POST"
+          novalidate
+          aria-label="Форма обратной связи"
+        >
+          <!-- Имя -->
+          <div class="form__field">
+            <label class="form__label" for="name">
+              Имя <span class="form__required" aria-hidden="true">*</span>
+            </label>
+            <input
+              class="form__input"
+              id="name"
+              type="text"
+              name="name"
+              placeholder="Ваше имя"
+              autocomplete="given-name"
+              aria-required="true"
+              aria-describedby="name-error"
+            >
+            <span
+              class="form__error"
+              id="name-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Телефон -->
+          <div class="form__field">
+            <label class="form__label" for="phone">
+              Телефон <span class="form__required" aria-hidden="true">*</span>
+            </label>
+            <input
+              class="form__input"
+              id="phone"
+              type="tel"
+              name="phone"
+              placeholder="+7 (___) ___-__-__"
+              autocomplete="tel"
+              aria-required="true"
+              aria-describedby="phone-error"
+              inputmode="tel"
+            >
+            <span
+              class="form__error"
+              id="phone-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Email -->
+          <div class="form__field">
+            <label class="form__label" for="email">
+              Email
+            </label>
+            <input
+              class="form__input"
+              id="email"
+              type="email"
+              name="email"
+              placeholder="example@mail.ru"
+              autocomplete="email"
+              aria-describedby="email-error"
+              inputmode="email"
+            >
+            <span
+              class="form__error"
+              id="email-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Вопрос -->
+          <div class="form__field form__field--full">
+            <label class="form__label" for="message">
+              Ваш вопрос
+            </label>
+            <textarea
+              class="form__textarea"
+              id="message"
+              name="message"
+              placeholder="Напишите ваш вопрос..."
+              rows="4"
+              aria-describedby="message-hint"
+            ></textarea>
+            <span class="form__hint" id="message-hint">
+              Необязательное поле
+            </span>
+          </div>
+
+          <!-- Согласие -->
+          <div class="form__field form__field--full form__field--checkbox">
+            <label class="form__checkbox-label" for="consent">
+              <input
+                class="form__checkbox"
+                id="consent"
+                type="checkbox"
+                name="consent"
+                value="1"
+                aria-required="true"
+                aria-describedby="consent-error"
+              >
+              <span class="form__checkbox-text">
+                Я принимаю
+                <a
+                  href="/privacy-policy/"
+                  class="form__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >политику конфиденциальности</a>
+                и даю согласие на обработку персональных данных
+              </span>
+            </label>
+            <span
+              class="form__error"
+              id="consent-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- CSRF-токен (Bitrix) -->
+          <input type="hidden" name="sessid" value="" id="sessid">
+
+          <!-- Кнопка отправки -->
+          <div class="form__field form__field--full form__field--submit">
+            <button
+              class="form__submit btn btn--primary btn--lg"
+              type="submit"
+              aria-describedby="form-status"
+            >
+              Отправить заявку
+            </button>
+            <div
+              class="form__status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            ></div>
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER — «подвал» сайта
+       ─────────────────────────────────────────────────────────
+       Семантика: <footer> с role="contentinfo".
+       4 колонки: логотип, навигация, контакты, соцсети.
+       На мобильном — вертикальный стек.
+       <address> для контактных данных (семантика RFC 2822).
+  ============================================================ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer__container container">
+
+      <!-- Лого + копирайт -->
+      <div class="footer__brand">
+        <a class="footer__logo logo" href="/" aria-label="FMF — на главную">
+          <img
+            class="logo__img logo__img--footer"
+            src="assets/img/logo-white.svg"
+            alt="FMF Supplements"
+            width="72"
+            height="28"
+            loading="lazy"
+          >
+        </a>
+        <p class="footer__tagline">
+          Профессиональные нутрицевтики<br>для активной жизни
+        </p>
+      </div>
+
+      <!-- Навигация в подвале -->
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <h3 class="footer__nav-title">Навигация</h3>
+        <ul class="footer__nav-list" role="list">
+          <li class="footer__nav-item">
+            <a class="footer__nav-link" href="#about">О продукте</a>
+          </li>
+          <li class="footer__nav-item">
+            <a class="footer__nav-link" href="#ingredients">Состав</a>
+          </li>
+          <li class="footer__nav-item">
+            <a class="footer__nav-link" href="#audience">Для кого</a>
+          </li>
+          <li class="footer__nav-item">
+            <a class="footer__nav-link" href="#faq">FAQ</a>
+          </li>
+          <li class="footer__nav-item">
+            <a class="footer__nav-link" href="#purchase">Купить</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Контакты -->
+      <address class="footer__contacts contacts" aria-label="Контактная информация">
+        <h3 class="contacts__title">Контакты</h3>
+        <ul class="contacts__list" role="list">
+          <li class="contacts__item">
+            <a
+              class="contacts__link contacts__link--email"
+              href="mailto:info@fmf.ru"
+              aria-label="Написать на info@fmf.ru"
+            >
+              info@fmf.ru
+            </a>
+          </li>
+          <li class="contacts__item">
+            <a
+              class="contacts__link contacts__link--phone"
+              href="tel:+78001234567"
+              aria-label="Позвонить 8-800-123-45-67"
+            >
+              8 800 123-45-67
+            </a>
+          </li>
+        </ul>
+      </address>
+
+      <!-- Социальные сети -->
+      <div class="footer__socials socials" aria-label="Мы в социальных сетях">
+        <h3 class="socials__title">Мы в соцсетях</h3>
+        <ul class="socials__list" role="list">
+          <li class="socials__item">
+            <a
+              class="socials__link"
+              href="https://vk.com/fmfsupplements"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ВКонтакте (открывается в новой вкладке)"
+            >
+              <img
+                src="assets/icons/social/vk.svg"
+                alt="ВКонтакте"
+                width="24"
+                height="24"
+                loading="lazy"
+              >
+            </a>
+          </li>
+          <li class="socials__item">
+            <a
+              class="socials__link"
+              href="https://t.me/fmfsupplements"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram (открывается в новой вкладке)"
+            >
+              <img
+                src="assets/icons/social/telegram.svg"
+                alt="Telegram"
+                width="24"
+                height="24"
+                loading="lazy"
+              >
+            </a>
+          </li>
+          <li class="socials__item">
+            <a
+              class="socials__link"
+              href="https://www.youtube.com/@fmfsupplements"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube (открывается в новой вкладке)"
+            >
+              <img
+                src="assets/icons/social/youtube.svg"
+                alt="YouTube"
+                width="24"
+                height="24"
+                loading="lazy"
+              >
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Нижняя строка копирайта -->
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner container">
+        <p class="footer__copy">
+          <small>
+            &copy; <time datetime="2025">2025</time> FMF Supplements.
+            Все права защищены.
+          </small>
+        </p>
+        <nav class="footer__legal" aria-label="Правовые документы">
+          <a class="footer__legal-link" href="/privacy-policy/">
+            Политика конфиденциальности
+          </a>
+          <a class="footer__legal-link" href="/terms/">
+            Пользовательское соглашение
+          </a>
+        </nav>
+        <p class="footer__disclaimer">
+          <small>
+            БАД. Не является лекарственным средством.
+          </small>
+        </p>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- ============================================================
+       STRUCTURED DATA — JSON-LD (SEO)
+       Не влияет на рендер, читается поисковиками.
+  ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Complex SW СУСТАВЫ",
+    "brand": { "@type": "Brand", "name": "FMF Supplements" },
+    "description": "Комплекс из 9 активных компонентов для ежедневной поддержки суставов.",
+    "image": "https://fmf.ru/assets/img/product/jar-hero@1x.png",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "RUB",
+      "price": "3660",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Можно ли принимать с другими препаратами?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Продукт совместим с большинством лекарственных препаратов. При постоянном приёме лекарств рекомендуется консультация врача."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Почему в форме порошка, а не капсул?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Одна порция порошка содержит столько активных компонентов, сколько потребовалось бы 17 обычных капсул."
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
